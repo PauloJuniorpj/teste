@@ -1,0 +1,21 @@
+[
+    {
+      "slug": "empresa-a",
+      "nome": "Empresa A Incrível",
+      "corPrimaria": "#1E40AF",
+      "descricao": "Somos a Empresa A, especialistas em soluções inovadoras para o seu negócio."
+    },
+    {
+      "slug": "empresa-b",
+      "nome": "Empresa B Soluções",
+      "corPrimaria": "#16A34A",
+      "descricao": "A Empresa B oferece consultoria estratégica para organizações públicas e privadas."
+    },
+    {
+      "slug": "empresa-c",
+      "nome": "Empresa c",
+      "corPrimaria": "#DC2626",
+      "descricao": "Esta empresa é a melhor do mundo"
+    }
+  ]
+  
